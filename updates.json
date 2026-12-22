@@ -1,0 +1,1048 @@
+{
+	"format": 1,
+	"version": 1,
+	"date": "2026-12-22",
+	"rules": {
+		"version": 1,
+		"date": "2026-12-22",
+		"note": {
+			"it": "Prima versione",
+			"en": "First version"
+		}
+	},
+	"cookies": {
+		"ga4": {
+			"purpose": {
+				"it": "Contare le visite e capire come vengono usate le pagine",
+				"en": "Count visits and understand how the pages are used"
+			},
+			"cookies": [
+				[
+					"_ga",
+					"2y",
+					1
+				],
+				[
+					"_ga_*",
+					"2y",
+					1
+				]
+			],
+			"outside": true,
+			"source": "https://support.google.com/analytics/answer/11397207",
+			"checked": "2026-12-22"
+		},
+		"google-ads": {
+			"purpose": {
+				"it": "Misurare i risultati degli annunci e mostrare annunci in base agli interessi",
+				"en": "Measure ad results and show ads based on interests"
+			},
+			"cookies": [
+				[
+					"_gcl_au",
+					"90d",
+					1
+				],
+				[
+					"_gcl_aw",
+					"90d",
+					1
+				],
+				[
+					"_gac_gb_*",
+					"90d",
+					1
+				],
+				[
+					"IDE",
+					"13m",
+					3,
+					"doubleclick.net"
+				],
+				[
+					"test_cookie",
+					"15min",
+					3,
+					"doubleclick.net"
+				]
+			],
+			"outside": true,
+			"source": "https://business.safety.google/adscookies/",
+			"checked": "2026-12-22"
+		},
+		"gtm": {
+			"purpose": {
+				"it": "Gestire gli strumenti di statistica e marketing del sito",
+				"en": "Manage the statistics and marketing tools of the site"
+			},
+			"cookies": [],
+			"outside": true,
+			"source": "",
+			"checked": "2026-12-22"
+		},
+		"matomo": {
+			"purpose": {
+				"it": "Contare le visite e capire come vengono usate le pagine",
+				"en": "Count visits and understand how the pages are used"
+			},
+			"cookies": [
+				[
+					"_pk_id*",
+					"13m",
+					1
+				],
+				[
+					"_pk_ses*",
+					"30min",
+					1
+				],
+				[
+					"_pk_ref*",
+					"6m",
+					1
+				]
+			],
+			"outside": false,
+			"source": "https://matomo.org/faq/general/faq_146/",
+			"checked": "2026-12-22"
+		},
+		"clarity": {
+			"purpose": {
+				"it": "Analizzare l'uso delle pagine con mappe di calore e registrazioni delle sessioni",
+				"en": "Analyse how pages are used with heatmaps and session recordings"
+			},
+			"cookies": [
+				[
+					"_clck",
+					"1y",
+					1
+				],
+				[
+					"_clsk",
+					"session",
+					1
+				],
+				[
+					"CLID",
+					"1y",
+					3,
+					"clarity.ms"
+				],
+				[
+					"SM",
+					"session",
+					3,
+					"clarity.ms"
+				],
+				[
+					"MUID",
+					"1y",
+					3,
+					"bing.com"
+				],
+				[
+					"MR",
+					"provider",
+					3,
+					"bing.com"
+				],
+				[
+					"ANONCHK",
+					"10min",
+					3,
+					"clarity.ms"
+				]
+			],
+			"outside": true,
+			"source": "https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-cookies",
+			"checked": "2026-12-22"
+		},
+		"hotjar": {
+			"purpose": {
+				"it": "Analizzare l'uso delle pagine con mappe di calore e registrazioni delle sessioni",
+				"en": "Analyse how pages are used with heatmaps and session recordings"
+			},
+			"cookies": [
+				[
+					"_hjSessionUser_*",
+					"1y",
+					1
+				],
+				[
+					"_hjSession_*",
+					"30min",
+					1
+				]
+			],
+			"outside": true,
+			"source": "https://github.com/jkwakman/Open-Cookie-Database",
+			"checked": "2026-12-22"
+		},
+		"meta": {
+			"purpose": {
+				"it": "Misurare i risultati delle campagne su Facebook e Instagram e mostrare annunci in base agli interessi",
+				"en": "Measure Facebook and Instagram campaigns and show ads based on interests"
+			},
+			"cookies": [
+				[
+					"_fbp",
+					"90d",
+					1
+				],
+				[
+					"_fbc",
+					"90d",
+					1
+				]
+			],
+			"outside": true,
+			"source": "https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/fbp-and-fbc/",
+			"checked": "2026-12-22"
+		},
+		"linkedin": {
+			"purpose": {
+				"it": "Misurare i risultati delle campagne su LinkedIn e mostrare annunci in base agli interessi",
+				"en": "Measure LinkedIn campaigns and show ads based on interests"
+			},
+			"cookies": [
+				[
+					"li_fat_id",
+					"30d",
+					1
+				],
+				[
+					"bcookie",
+					"1y",
+					3,
+					"linkedin.com"
+				],
+				[
+					"lidc",
+					"24h",
+					3,
+					"linkedin.com"
+				],
+				[
+					"li_gc",
+					"6m",
+					3,
+					"linkedin.com"
+				],
+				[
+					"UserMatchHistory",
+					"30d",
+					3,
+					"linkedin.com"
+				],
+				[
+					"AnalyticsSyncHistory",
+					"30d",
+					3,
+					"linkedin.com"
+				]
+			],
+			"outside": true,
+			"source": "https://www.linkedin.com/legal/l/cookie-table",
+			"checked": "2026-12-22"
+		},
+		"tiktok": {
+			"purpose": {
+				"it": "Misurare i risultati delle campagne su TikTok e mostrare annunci in base agli interessi",
+				"en": "Measure TikTok campaigns and show ads based on interests"
+			},
+			"cookies": [
+				[
+					"_ttp",
+					"13m",
+					1
+				],
+				[
+					"_ttp",
+					"13m",
+					3,
+					"tiktok.com"
+				],
+				[
+					"ttcsid*",
+					"13m",
+					1
+				],
+				[
+					"_tt_enable_cookie",
+					"13m",
+					1
+				]
+			],
+			"outside": true,
+			"source": "https://ads.tiktok.com/help/article/using-cookies-with-tiktok-pixel",
+			"checked": "2026-12-22"
+		},
+		"youtube": {
+			"purpose": {
+				"it": "Mostrare i video di YouTube nelle pagine",
+				"en": "Show YouTube videos in the pages"
+			},
+			"cookies": [
+				[
+					"YSC",
+					"session",
+					3,
+					"youtube.com"
+				],
+				[
+					"VISITOR_INFO1_LIVE",
+					"180d",
+					3,
+					"youtube.com"
+				],
+				[
+					"VISITOR_PRIVACY_METADATA",
+					"180d",
+					3,
+					"youtube.com"
+				],
+				[
+					"__Secure-ROLLOUT_TOKEN",
+					"180d",
+					3,
+					"youtube.com"
+				],
+				[
+					"__Secure-YNID",
+					"180d",
+					3,
+					"youtube.com"
+				]
+			],
+			"outside": true,
+			"source": "https://business.safety.google/adscookies/",
+			"checked": "2026-12-22"
+		},
+		"vimeo": {
+			"purpose": {
+				"it": "Mostrare i video di Vimeo nelle pagine",
+				"en": "Show Vimeo videos in the pages"
+			},
+			"cookies": [
+				[
+					"vuid",
+					"provider",
+					3,
+					"vimeo.com"
+				]
+			],
+			"outside": true,
+			"source": "https://vimeo.com/cookie_policy",
+			"checked": "2026-12-22"
+		},
+		"google-maps": {
+			"purpose": {
+				"it": "Mostrare le mappe nelle pagine",
+				"en": "Show maps in the pages"
+			},
+			"cookies": [
+				[
+					"NID",
+					"6m",
+					3,
+					"google.com"
+				]
+			],
+			"outside": true,
+			"source": "https://business.safety.google/adscookies/",
+			"checked": "2026-12-22"
+		},
+		"openstreetmap": {
+			"purpose": {
+				"it": "Mostrare le mappe nelle pagine",
+				"en": "Show maps in the pages"
+			},
+			"cookies": [],
+			"outside": true,
+			"source": "",
+			"checked": "2026-12-22"
+		},
+		"recaptcha": {
+			"purpose": {
+				"it": "Proteggere i moduli dallo spam e dagli invii automatici",
+				"en": "Protect the forms from spam and automated submissions"
+			},
+			"cookies": [
+				[
+					"_GRECAPTCHA",
+					"6m",
+					3,
+					"google.com"
+				]
+			],
+			"outside": true,
+			"source": "https://github.com/jkwakman/Open-Cookie-Database",
+			"checked": "2026-12-22"
+		},
+		"calendly": {
+			"purpose": {
+				"it": "Prenotare un appuntamento",
+				"en": "Book an appointment"
+			},
+			"cookies": [],
+			"outside": true,
+			"source": "",
+			"checked": "2026-12-22"
+		},
+		"spotify": {
+			"purpose": {
+				"it": "Ascoltare i contenuti di Spotify nelle pagine",
+				"en": "Play Spotify content in the pages"
+			},
+			"cookies": [
+				[
+					"sp_t",
+					"2m",
+					3,
+					"spotify.com"
+				],
+				[
+					"sp_landing",
+					"24h",
+					3,
+					"spotify.com"
+				]
+			],
+			"outside": true,
+			"source": "https://github.com/jkwakman/Open-Cookie-Database",
+			"checked": "2026-12-22"
+		},
+		"instagram": {
+			"purpose": {
+				"it": "Mostrare i contenuti di Instagram nelle pagine",
+				"en": "Show Instagram content in the pages"
+			},
+			"cookies": [],
+			"outside": true,
+			"source": "",
+			"checked": "2026-12-22"
+		}
+	},
+	"texts": {
+		"it": {
+			"months": [
+				"gennaio",
+				"febbraio",
+				"marzo",
+				"aprile",
+				"maggio",
+				"giugno",
+				"luglio",
+				"agosto",
+				"settembre",
+				"ottobre",
+				"novembre",
+				"dicembre"
+			],
+			"units": {
+				"min": [
+					"{n} minuto",
+					"{n} minuti"
+				],
+				"h": [
+					"{n} ora",
+					"{n} ore"
+				],
+				"d": [
+					"{n} giorno",
+					"{n} giorni"
+				],
+				"m": [
+					"{n} mese",
+					"{n} mesi"
+				],
+				"y": [
+					"{n} anno",
+					"{n} anni"
+				],
+				"session": "Fino alla chiusura del browser",
+				"provider": "Stabilita dal fornitore"
+			},
+			"labels": {
+				"vat": "P. IVA",
+				"email": "Email",
+				"pec": "PEC",
+				"phone": "Telefono",
+				"data": "Dati",
+				"basis": "Base giuridica",
+				"keep": "Conservazione",
+				"required": "Conferimento",
+				"cookie": "Cookie",
+				"type": "Tipo",
+				"duration": "Durata",
+				"first": "Prima parte",
+				"third": "Terza parte",
+				"provider": "Fornitore",
+				"purpose": "Finalità",
+				"policy": "informativa",
+				"hosting": "hosting del sito",
+				"noCookies": "Funziona senza cookie.",
+				"byProvider": "I cookie dipendono dal fornitore e sono descritti nella sua informativa.",
+				"byTags": "Non usa cookie propri: carica solo gli strumenti elencati in questa pagina.",
+				"table": "Cookie di"
+			},
+			"cookiePolicy": [
+				{
+					"html": [
+						"<p>Ultimo aggiornamento: {updated}</p>",
+						"<p>Questa pagina spiega quali cookie e strumenti di tracciamento usa {site.name} ({site.url}), a cosa servono e come gestirli. Completa la <a href=\"{privacyUrl}\">privacy policy</a>.</p>"
+					]
+				},
+				{
+					"title": "Cosa sono i cookie",
+					"html": [
+						"<p>I cookie sono piccoli file di testo che un sito salva sul tuo dispositivo e rilegge alle visite successive. Strumenti simili, come i pixel, la memoria locale del browser e gli script, possono raccogliere le stesse informazioni. In questa pagina li chiamiamo tutti cookie.</p>"
+					]
+				},
+				{
+					"title": "Come li classifichiamo",
+					"html": [
+						"<p><strong>Per finalità.</strong> I cookie tecnici servono al funzionamento del sito e non richiedono il consenso. Quelli funzionali, statistici e di marketing partono solo se li accetti.</p>",
+						"<p><strong>Per provenienza.</strong> Sono di prima parte quelli salvati con il dominio di questo sito, anche quando li usa un fornitore esterno. Sono di terza parte quelli salvati con il dominio del fornitore.</p>"
+					]
+				},
+				{
+					"title": "I cookie di questo sito",
+					"html": [
+						{
+							"if": "!optional",
+							"html": "<p>Questo sito usa solo cookie tecnici. Per questo non ti chiediamo il consenso.</p>"
+						},
+						"@cookies"
+					]
+				},
+				{
+					"if": "optional",
+					"title": "Come gestire le tue scelte",
+					"html": [
+						"<p>Alla prima visita puoi accettare tutti i cookie, rifiutarli o scegliere per categoria. Se chiudi l'avviso con la X restano attivi solo i cookie tecnici. La scelta vale {consentMonths} mesi: te la chiediamo di nuovo prima solo se cambiano i servizi o le finalità.</p>",
+						"<p>Puoi cambiare idea quando vuoi: <a href=\"#cookie-preferences\">apri le preferenze cookie</a>. Se revochi il consenso, il sito smette di caricare quei servizi e cancella i loro cookie di prima parte. Quelli di terza parte si cancellano dalle impostazioni del browser.</p>",
+						{
+							"if": "log",
+							"html": "<p>Conserviamo una prova della scelta: data, identificativo casuale, categorie accettate, servizi mostrati, lingua e pagina. Non salviamo l'indirizzo IP. La prova si cancella dopo {logMonths} mesi.</p>"
+						}
+					]
+				},
+				{
+					"title": "Gestire i cookie dal browser",
+					"html": [
+						"<p>Puoi bloccare o cancellare i cookie anche dalle impostazioni del browser. Senza i cookie tecnici alcune parti del sito possono non funzionare.</p>"
+					]
+				},
+				{
+					"title": "I tuoi diritti",
+					"html": [
+						"<p>{controller.name} è il titolare del trattamento. Puoi chiedere accesso, rettifica, cancellazione e gli altri diritti previsti dal GDPR scrivendo a <a href=\"mailto:{controller.email}\">{controller.email}</a>. Puoi anche presentare un reclamo al Garante per la protezione dei dati personali. Trovi tutti i dettagli, compresi i destinatari dei dati e i trasferimenti fuori dall'Unione europea, nella <a href=\"{privacyUrl}\">privacy policy</a>.</p>"
+					]
+				}
+			],
+			"privacyPolicy": [
+				{
+					"html": [
+						"<p>Ultimo aggiornamento: {updated}</p>",
+						"<p>Questa informativa spiega come trattiamo i dati personali di chi visita {site.name} ({site.url}), secondo l'articolo 13 del Regolamento (UE) 2016/679 (GDPR). Non riguarda i siti di altri a cui puoi arrivare dai nostri link.</p>"
+					]
+				},
+				{
+					"title": "Chi tratta i dati",
+					"html": [
+						"<p>Il titolare del trattamento è:</p>",
+						"@controller",
+						{
+							"if": "dpo",
+							"html": "<p>Il responsabile della protezione dei dati (DPO) si contatta a <a href=\"mailto:{dpo}\">{dpo}</a>.</p>"
+						}
+					]
+				},
+				{
+					"title": "Quali dati trattiamo e perché",
+					"html": [
+						"@processing"
+					]
+				},
+				{
+					"title": "Cookie",
+					"html": [
+						"<p>L'elenco dei cookie, con finalità e durata, è nella <a href=\"{cookieUrl}\">cookie policy</a>.</p>"
+					]
+				},
+				{
+					"title": "Come trattiamo i dati",
+					"html": [
+						"<p>Usiamo strumenti informatici e misure di sicurezza adeguate a evitare perdita, uso illecito e accesso non autorizzato. Non prendiamo decisioni basate unicamente su trattamenti automatizzati che producono effetti giuridici su di te o ti colpiscono in modo significativo.</p>"
+					]
+				},
+				{
+					"title": "A chi comunichiamo i dati",
+					"html": [
+						"<p>I dati sono trattati da persone autorizzate e da fornitori che lavorano per noi, nominati responsabili del trattamento quando serve. Possiamo comunicarli anche a consulenti e autorità, se la legge lo richiede. Non li vendiamo.</p>",
+						"@recipients",
+						{
+							"if": "optional",
+							"html": "<p>Alcuni fornitori di servizi statistici, di marketing e di contenuti incorporati trattano i dati anche per finalità proprie, come titolari autonomi o contitolari: per questo rimandiamo alle loro informative.</p>"
+						}
+					]
+				},
+				{
+					"title": "Trasferimenti fuori dall'Unione europea",
+					"html": [
+						{
+							"if": "outside",
+							"html": "<p>Alcuni fornitori possono trattare i dati fuori dallo Spazio economico europeo, per esempio negli Stati Uniti. In questi casi il trasferimento si basa su una decisione di adeguatezza della Commissione europea, come il Data Privacy Framework per le aziende statunitensi che vi aderiscono, oppure sulle clausole contrattuali tipo. Puoi chiederci informazioni sulle garanzie e una copia scrivendo a <a href=\"mailto:{controller.email}\">{controller.email}</a>.</p>"
+						},
+						{
+							"if": "!outside",
+							"html": "<p>Non trasferiamo i dati fuori dallo Spazio economico europeo.</p>"
+						}
+					]
+				},
+				{
+					"title": "I tuoi diritti",
+					"html": [
+						"<p>Puoi chiederci in ogni momento:</p>",
+						"<ul><li>di sapere se trattiamo i tuoi dati e di averne una copia;</li><li>di correggerli o aggiornarli;</li><li>di cancellarli;</li><li>di limitarne il trattamento;</li><li>di riceverli in un formato leggibile da un computer o di trasferirli a un altro titolare;</li><li>di opporti al trattamento basato sul legittimo interesse.</li></ul>",
+						"<p>Se il trattamento si basa sul consenso puoi revocarlo quando vuoi. Quanto fatto prima della revoca resta valido.</p>",
+						"<p>Scrivi a <a href=\"mailto:{controller.email}\">{controller.email}</a>. Rispondiamo entro un mese. Nei casi complessi il termine può essere prorogato di altri due mesi, e in quel caso ti avvisiamo.</p>",
+						"<p>Se pensi che i tuoi dati non siano trattati correttamente puoi presentare un reclamo al Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma, <a href=\"https://www.garanteprivacy.it\">www.garanteprivacy.it</a>, o all'autorità del Paese dell'Unione europea in cui vivi o lavori.</p>"
+					]
+				},
+				{
+					"title": "Minori",
+					"html": [
+						"<p>Il sito non si rivolge a minori di 14 anni e non raccoglie consapevolmente i loro dati. Se ti accorgi che un minore ci ha inviato dei dati, scrivici e li cancelleremo.</p>"
+					]
+				},
+				{
+					"title": "Modifiche",
+					"html": [
+						"<p>Possiamo aggiornare questa informativa. La data in alto indica l'ultima modifica. Se i cambiamenti riguardano trattamenti basati sul consenso, te lo chiederemo di nuovo.</p>"
+					]
+				}
+			],
+			"processing": {
+				"navigation": {
+					"title": "Navigazione del sito",
+					"text": "Il server registra in automatico i dati tecnici di ogni richiesta, per far funzionare il sito e proteggerlo da abusi.",
+					"data": "indirizzo IP, data e ora, pagina richiesta, browser e sistema operativo",
+					"basis": "legittimo interesse a garantire funzionamento e sicurezza del sito (art. 6.1.f GDPR)",
+					"keep": "{logDays} giorni, salvo la necessità di accertare reati",
+					"required": "necessario per visitare il sito"
+				},
+				"contact": {
+					"title": "Richieste di contatto",
+					"text": "Usiamo i dati che ci invii con i moduli, per email o per telefono solo per risponderti.",
+					"data": "nome, email e quanto scrivi nel messaggio",
+					"basis": "misure precontrattuali su tua richiesta (art. 6.1.b GDPR)",
+					"keep": "{months} mesi dall'ultimo contatto",
+					"required": "facoltativo, ma senza i dati obbligatori non possiamo risponderti"
+				},
+				"newsletter": {
+					"title": "Newsletter",
+					"text": "Se ti iscrivi ti inviamo aggiornamenti e comunicazioni promozionali per email. Puoi cancellarti dal link in ogni messaggio.",
+					"data": "email e gli altri dati che inserisci nel modulo di iscrizione",
+					"basis": "consenso (art. 6.1.a GDPR)",
+					"keep": "fino alla cancellazione dell'iscrizione",
+					"required": "facoltativo"
+				},
+				"account": {
+					"title": "Area riservata",
+					"text": "Se crei un account usiamo i dati per darti accesso e gestire il servizio.",
+					"data": "nome, email, password cifrata e dati che aggiungi al profilo",
+					"basis": "esecuzione del contratto (art. 6.1.b GDPR)",
+					"keep": "fino alla chiusura dell'account",
+					"required": "necessario per usare l'area riservata"
+				},
+				"orders": {
+					"title": "Ordini e pagamenti",
+					"text": "Usiamo i dati per gestire ordini, consegne, pagamenti, resi e obblighi fiscali. I dati della carta sono trattati dal fornitore del pagamento: noi non li conserviamo.",
+					"data": "nome, indirizzi, contatti, dati di fatturazione e prodotti acquistati",
+					"basis": "esecuzione del contratto e obblighi di legge (art. 6.1.b e 6.1.c GDPR)",
+					"keep": "10 anni per i documenti contabili",
+					"required": "necessario per completare l'ordine"
+				},
+				"jobs": {
+					"title": "Candidature",
+					"text": "Usiamo i dati che ci invii per valutare la tua candidatura. Non inserire informazioni su salute, opinioni o altri dati particolari se non sono necessarie.",
+					"data": "dati del curriculum e del messaggio",
+					"basis": "misure precontrattuali su tua richiesta (art. 6.1.b GDPR)",
+					"keep": "{months} mesi dalla ricezione",
+					"required": "facoltativo, ma senza i dati non possiamo valutare la candidatura"
+				},
+				"cookieless": {
+					"title": "Statistiche senza cookie",
+					"text": "Contiamo le visite in forma aggregata, senza cookie e con l'indirizzo IP mascherato. Non riconosciamo il singolo visitatore e non uniamo questi dati ad altri.",
+					"data": "pagina visitata, provenienza, tipo di dispositivo, IP mascherato",
+					"basis": "legittimo interesse a conoscere l'uso del sito in forma aggregata (art. 6.1.f GDPR)",
+					"keep": "{statsMonths} mesi, poi solo dati aggregati",
+					"required": "automatico; puoi opporti scrivendoci"
+				},
+				"functional": {
+					"title": "Funzioni aggiuntive",
+					"text": "Se accetti i cookie funzionali attiviamo servizi come mappe e prenotazioni, forniti da terzi.",
+					"data": "indirizzo IP, dati del dispositivo e interazioni con il servizio",
+					"basis": "consenso (art. 6.1.a GDPR)",
+					"keep": "le durate dei cookie sono nella cookie policy, quelle dei fornitori nelle loro informative",
+					"required": "facoltativo"
+				},
+				"statistics": {
+					"title": "Statistiche",
+					"text": "Se accetti i cookie statistici misuriamo come viene usato il sito, per migliorarlo.",
+					"data": "identificativi dei cookie, pagine viste, provenienza, dati del dispositivo",
+					"basis": "consenso (art. 6.1.a GDPR)",
+					"keep": "le durate dei cookie sono nella cookie policy, quelle dei fornitori nelle loro informative",
+					"required": "facoltativo"
+				},
+				"marketing": {
+					"title": "Marketing",
+					"text": "Se accetti i cookie di marketing misuriamo i risultati delle campagne e possono esserti mostrati annunci e contenuti in base ai tuoi interessi.",
+					"data": "identificativi dei cookie, pagine viste, azioni compiute, dati del dispositivo",
+					"basis": "consenso (art. 6.1.a GDPR)",
+					"keep": "le durate dei cookie sono nella cookie policy, quelle dei fornitori nelle loro informative",
+					"required": "facoltativo"
+				},
+				"log": {
+					"title": "Registro delle scelte sui cookie",
+					"text": "Conserviamo la prova della tua scelta, come chiede il GDPR.",
+					"data": "data, identificativo casuale, categorie accettate, servizi mostrati, lingua e pagina, senza indirizzo IP",
+					"basis": "obbligo di dimostrare il consenso (art. 6.1.c e 7.1 GDPR)",
+					"keep": "{logMonths} mesi",
+					"required": "automatico quando fai una scelta"
+				}
+			},
+			"cookieCategories": {
+				"necessary": {
+					"title": "Tecnici",
+					"text": "Servono al funzionamento del sito. Non richiedono il consenso."
+				},
+				"functional": {
+					"title": "Funzionali",
+					"text": "Attivano funzioni in più o ricordano le tue preferenze. Partono solo con il consenso."
+				},
+				"statistics": {
+					"title": "Statistici",
+					"text": "Misurano come viene usato il sito. Partono solo con il consenso."
+				},
+				"marketing": {
+					"title": "Marketing",
+					"text": "Misurano le campagne e mostrano annunci e contenuti di altre piattaforme. Partono solo con il consenso."
+				}
+			},
+			"ownCookie": "Ricordare la tua scelta sui cookie"
+		},
+		"en": {
+			"months": [
+				"January",
+				"February",
+				"March",
+				"April",
+				"May",
+				"June",
+				"July",
+				"August",
+				"September",
+				"October",
+				"November",
+				"December"
+			],
+			"units": {
+				"min": [
+					"{n} minute",
+					"{n} minutes"
+				],
+				"h": [
+					"{n} hour",
+					"{n} hours"
+				],
+				"d": [
+					"{n} day",
+					"{n} days"
+				],
+				"m": [
+					"{n} month",
+					"{n} months"
+				],
+				"y": [
+					"{n} year",
+					"{n} years"
+				],
+				"session": "Until you close the browser",
+				"provider": "Set by the provider"
+			},
+			"labels": {
+				"vat": "VAT no.",
+				"email": "Email",
+				"pec": "Certified email (PEC)",
+				"phone": "Phone",
+				"data": "Data",
+				"basis": "Legal basis",
+				"keep": "Retention",
+				"required": "Do you have to provide it?",
+				"cookie": "Cookie",
+				"type": "Type",
+				"duration": "Duration",
+				"first": "First party",
+				"third": "Third party",
+				"provider": "Provider",
+				"purpose": "Purpose",
+				"policy": "privacy notice",
+				"hosting": "website hosting",
+				"noCookies": "It works without cookies.",
+				"byProvider": "The cookies depend on the provider and are described in its privacy notice.",
+				"byTags": "It has no cookies of its own: it only loads the tools listed on this page.",
+				"table": "Cookies of"
+			},
+			"cookiePolicy": [
+				{
+					"html": [
+						"<p>Last updated: {updated}</p>",
+						"<p>This page explains which cookies and tracking tools {site.name} ({site.url}) uses, what they are for and how to manage them. It completes our <a href=\"{privacyUrl}\">privacy policy</a>.</p>"
+					]
+				},
+				{
+					"title": "What cookies are",
+					"html": [
+						"<p>Cookies are small text files that a site saves on your device and reads again on later visits. Similar tools, such as pixels, local storage and scripts, can collect the same information. On this page we call them all cookies.</p>"
+					]
+				},
+				{
+					"title": "How we classify them",
+					"html": [
+						"<p><strong>By purpose.</strong> Technical cookies make the site work and don't need consent. Functional, statistics and marketing cookies start only if you accept them.</p>",
+						"<p><strong>By origin.</strong> First-party cookies are saved under the domain of this site, even when an external provider uses them. Third-party cookies are saved under the provider's domain.</p>"
+					]
+				},
+				{
+					"title": "Cookies on this site",
+					"html": [
+						{
+							"if": "!optional",
+							"html": "<p>This site uses technical cookies only. That is why we don't ask for your consent.</p>"
+						},
+						"@cookies"
+					]
+				},
+				{
+					"if": "optional",
+					"title": "How to manage your choices",
+					"html": [
+						"<p>On your first visit you can accept all cookies, reject them or choose by category. If you close the notice with the X, only technical cookies stay on. Your choice lasts {consentMonths} months: we ask again earlier only if the services or the purposes change.</p>",
+						"<p>You can change your mind at any time: <a href=\"#cookie-preferences\">open the cookie preferences</a>. If you withdraw consent, the site stops loading those services and deletes their first-party cookies. You can delete third-party ones in your browser settings.</p>",
+						{
+							"if": "log",
+							"html": "<p>We keep proof of your choice: date, random identifier, accepted categories, services shown, language and page. We don't save your IP address. The proof is deleted after {logMonths} months.</p>"
+						}
+					]
+				},
+				{
+					"title": "Managing cookies in your browser",
+					"html": [
+						"<p>You can also block or delete cookies in your browser settings. Without technical cookies some parts of the site may not work.</p>"
+					]
+				},
+				{
+					"title": "Your rights",
+					"html": [
+						"<p>{controller.name} is the data controller. You can ask for access, rectification, erasure and the other rights set out in the GDPR by writing to <a href=\"mailto:{controller.email}\">{controller.email}</a>. You can also lodge a complaint with a data protection authority. All the details, including who receives the data and transfers outside the European Union, are in our <a href=\"{privacyUrl}\">privacy policy</a>.</p>"
+					]
+				}
+			],
+			"privacyPolicy": [
+				{
+					"html": [
+						"<p>Last updated: {updated}</p>",
+						"<p>This notice explains how we process the personal data of people who visit {site.name} ({site.url}), under Article 13 of Regulation (EU) 2016/679 (GDPR). It doesn't cover other people's sites that you can reach from our links.</p>"
+					]
+				},
+				{
+					"title": "Who processes the data",
+					"html": [
+						"<p>The data controller is:</p>",
+						"@controller",
+						{
+							"if": "dpo",
+							"html": "<p>You can contact the data protection officer (DPO) at <a href=\"mailto:{dpo}\">{dpo}</a>.</p>"
+						}
+					]
+				},
+				{
+					"title": "What data we process and why",
+					"html": [
+						"@processing"
+					]
+				},
+				{
+					"title": "Cookies",
+					"html": [
+						"<p>The list of cookies, with purpose and duration, is in our <a href=\"{cookieUrl}\">cookie policy</a>.</p>"
+					]
+				},
+				{
+					"title": "How we process the data",
+					"html": [
+						"<p>We use IT tools and security measures suited to preventing loss, unlawful use and unauthorised access. We don't make decisions based solely on automated processing that have legal effects on you or affect you significantly.</p>"
+					]
+				},
+				{
+					"title": "Who receives the data",
+					"html": [
+						"<p>Data is processed by authorised people and by suppliers who work for us, appointed as data processors where needed. We may also share it with advisers and authorities if the law requires it. We don't sell it.</p>",
+						"@recipients",
+						{
+							"if": "optional",
+							"html": "<p>Some providers of statistics, marketing and embedded content also process data for their own purposes, as independent or joint controllers: please see their privacy notices.</p>"
+						}
+					]
+				},
+				{
+					"title": "Transfers outside the European Union",
+					"html": [
+						{
+							"if": "outside",
+							"html": "<p>Some providers may process data outside the European Economic Area, for example in the United States. In these cases the transfer relies on an adequacy decision of the European Commission, such as the Data Privacy Framework for the US companies that take part in it, or on standard contractual clauses. You can ask us about the safeguards and for a copy by writing to <a href=\"mailto:{controller.email}\">{controller.email}</a>.</p>"
+						},
+						{
+							"if": "!outside",
+							"html": "<p>We don't transfer data outside the European Economic Area.</p>"
+						}
+					]
+				},
+				{
+					"title": "Your rights",
+					"html": [
+						"<p>You can ask us at any time:</p>",
+						"<ul><li>whether we process your data, and for a copy of it;</li><li>to correct or update it;</li><li>to erase it;</li><li>to restrict its processing;</li><li>to receive it in a machine-readable format or transfer it to another controller;</li><li>to stop processing based on legitimate interest.</li></ul>",
+						"<p>If the processing is based on consent you can withdraw it at any time. What was done before the withdrawal stays valid.</p>",
+						"<p>Write to <a href=\"mailto:{controller.email}\">{controller.email}</a>. We reply within one month. In complex cases this can be extended by two more months, and we will let you know.</p>",
+						"<p>If you think your data is not processed correctly you can lodge a complaint with the Italian data protection authority (Garante per la protezione dei dati personali), Piazza Venezia 11, 00187 Rome, <a href=\"https://www.garanteprivacy.it\">www.garanteprivacy.it</a>, or with the authority of the EU country where you live or work.</p>"
+					]
+				},
+				{
+					"title": "Children",
+					"html": [
+						"<p>The site is not aimed at children under 14 and doesn't knowingly collect their data. If you notice that a child has sent us data, write to us and we will delete it.</p>"
+					]
+				},
+				{
+					"title": "Changes",
+					"html": [
+						"<p>We may update this notice. The date at the top shows the last change. If the changes concern processing based on consent, we will ask for it again.</p>"
+					]
+				}
+			],
+			"processing": {
+				"navigation": {
+					"title": "Browsing the site",
+					"text": "The server automatically records the technical data of each request, to run the site and protect it from abuse.",
+					"data": "IP address, date and time, page requested, browser and operating system",
+					"basis": "legitimate interest in keeping the site working and secure (Art. 6(1)(f) GDPR)",
+					"keep": "{logDays} days, unless needed to investigate crimes",
+					"required": "needed to visit the site"
+				},
+				"contact": {
+					"title": "Contact requests",
+					"text": "We use the data you send through forms, by email or by phone only to reply to you.",
+					"data": "name, email and what you write in the message",
+					"basis": "steps taken at your request before a contract (Art. 6(1)(b) GDPR)",
+					"keep": "{months} months from the last contact",
+					"required": "optional, but without the mandatory data we can't reply"
+				},
+				"newsletter": {
+					"title": "Newsletter",
+					"text": "If you subscribe we send you updates and promotional messages by email. You can unsubscribe from the link in every message.",
+					"data": "email and the other data you enter in the sign-up form",
+					"basis": "consent (Art. 6(1)(a) GDPR)",
+					"keep": "until you unsubscribe",
+					"required": "optional"
+				},
+				"account": {
+					"title": "Account",
+					"text": "If you create an account we use the data to give you access and manage the service.",
+					"data": "name, email, encrypted password and data you add to your profile",
+					"basis": "performance of the contract (Art. 6(1)(b) GDPR)",
+					"keep": "until the account is closed",
+					"required": "needed to use the account"
+				},
+				"orders": {
+					"title": "Orders and payments",
+					"text": "We use the data to manage orders, deliveries, payments, returns and tax duties. Card data is processed by the payment provider: we don't keep it.",
+					"data": "name, addresses, contact details, billing data and products purchased",
+					"basis": "performance of the contract and legal obligations (Art. 6(1)(b) and 6(1)(c) GDPR)",
+					"keep": "10 years for accounting documents",
+					"required": "needed to complete the order"
+				},
+				"jobs": {
+					"title": "Job applications",
+					"text": "We use the data you send to assess your application. Don't include information about health, opinions or other special data unless it is necessary.",
+					"data": "data in your CV and message",
+					"basis": "steps taken at your request before a contract (Art. 6(1)(b) GDPR)",
+					"keep": "{months} months from receipt",
+					"required": "optional, but without the data we can't assess the application"
+				},
+				"cookieless": {
+					"title": "Statistics without cookies",
+					"text": "We count visits in aggregate form, without cookies and with a masked IP address. We don't recognise individual visitors and don't combine this data with other data.",
+					"data": "page visited, source, type of device, masked IP address",
+					"basis": "legitimate interest in knowing how the site is used in aggregate form (Art. 6(1)(f) GDPR)",
+					"keep": "{statsMonths} months, then aggregate data only",
+					"required": "automatic; you can object by writing to us"
+				},
+				"functional": {
+					"title": "Extra features",
+					"text": "If you accept functional cookies we turn on services such as maps and bookings, supplied by third parties.",
+					"data": "IP address, device data and interactions with the service",
+					"basis": "consent (Art. 6(1)(a) GDPR)",
+					"keep": "cookie durations are in the cookie policy, those of the providers in their privacy notices",
+					"required": "optional"
+				},
+				"statistics": {
+					"title": "Statistics",
+					"text": "If you accept statistics cookies we measure how the site is used, to improve it.",
+					"data": "cookie identifiers, pages viewed, source, device data",
+					"basis": "consent (Art. 6(1)(a) GDPR)",
+					"keep": "cookie durations are in the cookie policy, those of the providers in their privacy notices",
+					"required": "optional"
+				},
+				"marketing": {
+					"title": "Marketing",
+					"text": "If you accept marketing cookies we measure campaign results, and you may be shown ads and content based on your interests.",
+					"data": "cookie identifiers, pages viewed, actions taken, device data",
+					"basis": "consent (Art. 6(1)(a) GDPR)",
+					"keep": "cookie durations are in the cookie policy, those of the providers in their privacy notices",
+					"required": "optional"
+				},
+				"log": {
+					"title": "Record of cookie choices",
+					"text": "We keep proof of your choice, as the GDPR requires.",
+					"data": "date, random identifier, accepted categories, services shown, language and page, without IP address",
+					"basis": "duty to demonstrate consent (Art. 6(1)(c) and 7(1) GDPR)",
+					"keep": "{logMonths} months",
+					"required": "automatic when you make a choice"
+				}
+			},
+			"cookieCategories": {
+				"necessary": {
+					"title": "Technical",
+					"text": "They make the site work. They don't need consent."
+				},
+				"functional": {
+					"title": "Functional",
+					"text": "They turn on extra features or remember your preferences. They start only with consent."
+				},
+				"statistics": {
+					"title": "Statistics",
+					"text": "They measure how the site is used. They start only with consent."
+				},
+				"marketing": {
+					"title": "Marketing",
+					"text": "They measure campaigns and show ads and content from other platforms. They start only with consent."
+				}
+			},
+			"ownCookie": "Remember your cookie choice"
+		}
+	}
+}
